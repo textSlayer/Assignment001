@@ -1,0 +1,394 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+.container{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#top_nav{
+    display: flex;
+    height: 64px;
+    width: 100vw;
+    justify-content: center;
+    background-color: rgb(255, 255, 255);
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+#image01{
+    height: 50px; ;
+    width: 108px; ;
+
+}
+#search_box{
+    height: 31px;
+    width: 750px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+#svg01{
+    height: 31px;
+    width: 39px;
+    margin-top: 5px;
+    margin-right: 0px;
+}
+#city{
+    height:64px ;
+    width: 328px;
+    display: flex;
+    border: 1px solid white;
+    background: white;
+    justify-content: center;
+    align-items: center;
+    
+    
+
+}
+
+
+#innerRight,#innerleft{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#button01{
+    background-color: rgb(235, 78, 98);
+    height: 25px;
+    width: 64px;
+    border-radius: 5px;
+    border: 2px solid rgb(235, 78, 98);
+    color: azure;
+}
+#menu01{
+    display: flex;
+    justify-content: center;
+}
+
+.allLink{
+    display: flex;
+    justify-content: space-around;
+    background-color:#f5f5f5;
+    height: 41px;
+    width: 100vw;
+}
+
+#innerleftLink,#innerrightLink{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.innerlinkBoxes{
+display: flex;
+justify-content: space-evenly;
+
+}
+.bigPoster{
+    height: 307px;
+    width: 100vw;
+    background-image: url('maxAmini.avif');
+    background-size: cover;
+    margin: 0px 0px 32px 0px;
+}
+.recContainer{
+    height: 28px;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+
+}
+.recommend{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 30px;
+    color: black;
+    justify-content: flex-start;
+    font-weight: 650;
+}
+#seeAll{
+    color: rgb(220, 53, 88);
+    font-size: 14px;
+    
+}
+
+.movieContainer{
+    
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(5,210px);
+    grid-template-rows:358px,36px ;
+    gap: 8px 50px;
+    justify-content: center;
+    margin-top: 20px;
+    
+}
+.moviePoster{
+    height: 358px;
+    width: 210px;
+    border: 1px solid black;
+    border-radius: 10px;
+
+}
+.titles01{
+    height: 36px;
+    width: 210px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+
+}
+#moviePoster01{
+    background-image: url('ParamSundari.avif');
+    background-size: cover;
+}
+#moviePoster02{
+    background-image: url('TheBengalFiles.avif');
+    background-size: cover;
+}
+
+#moviePoster03{
+    background-image: url('Lokah.avif');
+    background-size: cover;
+}
+#moviePoster04{
+    background-image: url('Madharaassi.avif');
+    background-size: cover;
+}#moviePoster05{
+    background-image: url('SuFromSo.avif');
+    background-size: cover;
+}
+.innerTitle{
+    color: rgb(161, 160, 160);
+    font-size: 17px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.innerUpperTitle{
+    color: black;
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.streamPic{
+    height: 151px;
+    width: 100vw;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.streamBGimg{
+    height: 105px;
+    width: 100vw;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-image: url('StreamLongImage.avif');
+    background-size: cover;
+    margin:30px;
+
+}
+#space{
+    height: 50px;
+    width: 100vw;
+}
+.EventsContainer{
+    height: 345px;
+    width: 100vw;
+}
+.EventTitle{
+    font-size: 2em;
+
+}
+.EventsImgContainer{
+    display: grid;
+    grid-template-columns: repeat(5,215px);
+    gap: 8px 50px;
+    justify-content:center;
+    align-items: center;
+    margin-top: 50px;
+
+}
+.EventsImgs{
+    height: 215px;
+    width: 215px;
+
+}
+#liveIcon01{
+    background-image: url('ComedyShows.avif');
+    background-size: cover;
+
+}
+#liveIcon02{
+    background-image: url('AmusementPark.avif');
+    background-size: cover;
+    
+}
+#liveIcon03{
+    background-image: url('TeatreShow.avif');
+    background-size: cover;
+    
+}
+#liveIcon04{
+    background-image: url('Kids.avif');
+    background-size: cover;
+    
+}
+#liveIcon05{
+    background-image: url('Adventure_Fun.avif');
+    background-size: cover;
+    
+}
+.premireTitle{
+    height: 130px;
+    width: 100vw;
+    background-color: rgb(43, 49, 72);
+    display: flex;
+    justify-content: center;
+    
+
+}
+.innerPremireTitle{
+    margin-top: 30px;
+    height: 100px;
+    width: 1230px;
+    /* border: 1px solid white; */
+    background-image:url('premierSS.png') ;
+    background-size: cover;
+
+
+}
+.premirePosterContainer{
+    height: 520px;
+    width: 100vw;
+    background-color: rgb(43, 49, 72);
+
+}
+#premiers{
+    color: white;
+    font-size: 24px;
+}
+#subPremiers{
+    color: white;
+    font-size: 14px;
+
+}
+.marginPremiers{
+    margin-left: 150px;
+    margin-right: 150px
+}
+.movieContainer2{
+    
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(5,210px);
+    grid-template-rows:358px,36px ;
+    gap: 8px 50px;
+    justify-content: center;
+    margin-top: 20px;
+    
+}
+.moviePoster01{
+    height: 358px;
+    width: 210px;
+    border: 1px solid black;
+    border-radius: 10px;
+
+}
+.titles02{
+    height: 36px;
+    width: 210px;
+    border: 1px solid  rgb(43, 49, 72);
+    border-radius: 10px;
+    color: #f5f5f5;
+    font-size: 20px;
+
+}
+#moviePoster06{
+    background-image: url('Superman01.avif');
+    background-size: cover;
+}
+#moviePoster07{
+    background-image: url('ALineOfFire.avif');
+    background-size: cover;
+}
+
+#moviePoster08{
+    background-image: url('Superman02.avif');
+    background-size: cover;
+}
+#moviePoster09{
+    background-image: url('Smurfs.avif');
+    background-size: cover;
+}#moviePoster10{
+    background-image: url('HolyGhost.avif');
+    background-size: cover;
+}
+.innerTitle01{
+    color: rgb(255, 255, 255);
+    font-size: 17px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.innerUpperTitle01{
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#moviePosterA1{
+    background-image: url('Rupali Tyagi.avif');
+    background-size: cover;
+}
+#moviePosterA2{
+    background-image: url('SamayRaina.avif');
+    background-size: cover;
+}
+#moviePosterA3{
+    background-image: url('RajShekar.avif');
+    background-size: cover;
+}
+#moviePosterA4{
+    background-image: url('Gaurav.avif');
+    background-size: cover;
+}
+#moviePosterA5{
+    background-image: url('ZakirKhan.avif');
+    background-size: cover;
+}
+#moviePosterB1{
+    background-image: url('ArmaanMalik.avif');
+    background-size: cover;
+}
+#moviePosterB2{
+    background-image: url('Rahgir.avif');
+    background-size: cover;
+}
+#moviePosterB3{
+    background-image: url('OnamNight.avif');
+    background-size: cover;
+}
+#moviePosterB4{
+    background-image: url('Sneha Shekar Live.avif');
+    background-size: cover;
+}
+#moviePosterB5{
+    background-image: url('Raghu Dixit.avif');
+    background-size: cover;
+}
+.lastContainer{
+    margin-top: 0px;
+    box-sizing: border-box;
+
+}
+.lastConatiner2{
+    margin-top: 0px;
+    box-sizing: border-box;
+   
+}
+.AllContLast{
+    background-color:#333 ;
+
+}
